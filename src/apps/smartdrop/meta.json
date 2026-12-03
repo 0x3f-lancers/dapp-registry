@@ -1,0 +1,24 @@
+{
+  "slug": "smartdrop",
+  "name": "SmartDrop",
+  "logoUrl": "https://smartdrop.melega.ai/brand/melega-smartdrop-full-square.png",
+  "category": "Web3 Developer Tools",
+  "subcategory": ["Transaction Tools"],
+  "chains": ["BNB Chain"],
+  "tags": ["Token Distribution", "Campaign Tools"],
+  "pricing": "Freemium",
+  "content": {
+    "short": "SmartDrop helps Web3 project teams configure and monitor token distribution campaigns.",
+    "description": "SmartDrop provides campaign tools for project teams distributing tokens. Organizers can define recipients, review the token budget, estimated network gas and campaign fee, and monitor receipts in the Control Room after approving and funding a campaign. The public guide documents one-time and recurring campaign modes. Setup is free; campaign fees and network gas apply to execution.",
+    "meta": "Explore SmartDrop, a token distribution campaign tool for project teams on BNB Smart Chain.",
+    "pageTitle": "SmartDrop - Web3 Developer Tools - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://smartdrop.melega.ai/",
+    "docs": "https://smartdrop.melega.ai/dashboard/docs"
+  },
+  "relations": {
+    "alternatives": ["multisender"],
+    "related": ["pandatool"]
+  }
+}
