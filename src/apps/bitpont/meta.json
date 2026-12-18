@@ -1,0 +1,47 @@
+{
+  "slug": "bitpont",
+  "name": "Bitpont",
+  "logoUrl": "https://www.bitpont.com/assets/bitpont-logo.png",
+  "category": "DeFi Dapps",
+  "subcategory": [
+    "Decentralized Exchanges"
+  ],
+  "chains": [
+    "Aptos",
+    "Arbitrum",
+    "Avalanche",
+    "BNB Chain",
+    "Base",
+    "Cronos",
+    "Ethereum",
+    "Linea",
+    "OP Mainnet",
+    "Polygon",
+    "Solana",
+    "Sui",
+    "Tron"
+  ],
+  "tags": [
+    "swaps",
+    "dex",
+    "routing"
+  ],
+  "pricing": "",
+  "content": {
+    "short": "Bitpont is a non-custodial interface for requesting token swap quotes and reviewing routes before signing in a wallet.",
+    "description": "Users select a network and token pair, enter an amount and request a swap quote. Bitpont displays the expected output and minimum received for the quoted route. Users review any required token approval separately and sign the swap in their wallet. Fees and available routes vary by network and provider.",
+    "meta": "Bitpont is a non-custodial interface for requesting token swap quotes and reviewing routes before signing in a wallet. Discover Bitpont and other DeFi Dapps on Lancers Web3 Explorer.",
+    "pageTitle": "Bitpont - DeFi Dapps - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://www.bitpont.com/",
+    "github": "https://github.com/bitpont",
+    "docs": "https://www.bitpont.com/developers/",
+    "twitter": "https://x.com/bitpont",
+    "telegram": "https://t.me/bitpont"
+  },
+  "relations": {
+    "alternatives": [],
+    "related": []
+  }
+}
