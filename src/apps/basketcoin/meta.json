@@ -1,0 +1,39 @@
+{
+  "slug": "basketcoin",
+  "name": "BasketCoin",
+  "logoUrl": "https://basket-coin.com/logo-256x256.png",
+  "category": "DeFi Dapps",
+  "subcategory": [
+    "Decentralized Indexes"
+  ],
+  "chains": [
+    "Base"
+  ],
+  "tags": [
+    "basket",
+    "index",
+    "purchasing power",
+    "base",
+    "defi"
+  ],
+  "pricing": "Free",
+  "content": {
+    "short": "BasketCoin (BKT) is an ERC-20 token on Base tracking an equal-weight basket of 16 currencies to preserve purchasing power.",
+    "description": "BasketCoin (BKT) is an ERC-20 token on Base designed to preserve purchasing power. It tracks an equal-weight basket of 16 currencies, 1/16 = 6.25% each, so a sharp move in any single currency changes the basket only slightly. BKT is backed by an onchain USDC reserve verifiable on Basescan. Users mint BKT with USDC and redeem BKT back to USDC through the onchain Vault; the 0.3% fee supports market liquidity. No yield; price can go down.",
+    "meta": "BasketCoin (BKT): ERC-20 token on Base tracking an equal-weight basket of 16 currencies to preserve purchasing power.",
+    "pageTitle": "BasketCoin - DeFi Dapps - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://basket-coin.com",
+    "github": "https://github.com/Anton-Manuilov/BasketCoin",
+    "docs": "https://basket-coin.com/reserves",
+    "twitter": "https://x.com/BasketCoinBKT",
+    "telegram": "https://t.me/BasketCoinHQ"
+  },
+  "relations": {
+    "alternatives": [],
+    "related": [
+      "index-coop"
+    ]
+  }
+}
