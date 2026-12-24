@@ -1,0 +1,38 @@
+{
+  "slug": "tronminter",
+  "name": "TronMinter",
+  "logoUrl": "https://www.tronminter.com/images/icon-512.png",
+  "category": "Web3 Wallet Tools",
+  "subcategory": [
+    "Token Management Tools"
+  ],
+  "chains": [
+    "Tron"
+  ],
+  "tags": [
+    "trc-20",
+    "tron",
+    "token creator",
+    "tronlink",
+    "multisender"
+  ],
+  "pricing": "Paid",
+  "content": {
+    "short": "TronMinter deploys TRC-20 tokens on TRON from a web form, for a flat 249 TRX plus network cost.",
+    "description": "TronMinter turns a short form into a TRC-20 contract on TRON. You pick the name, symbol, supply and decimals, choose whether it can be minted, burned or paused, then pay through TronLink. The full supply and contract ownership go to your wallet. The site also has a multisender and a liquidity locker for SunSwap LP tokens.",
+    "meta": "TronMinter deploys TRC-20 tokens on TRON from a web form, for a flat 249 TRX plus network cost. Discover TronMinter and other Web3 Wallet Tools on Lancers Web3 Explorer.",
+    "pageTitle": "TronMinter - Web3 Wallet Tools - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://www.tronminter.com/",
+    "github": "https://github.com/grahammccann/tronminter-trc20-token",
+    "docs": "https://www.tronminter.com/how-it-works/",
+    "twitter": "https://x.com/TronMinterCom"
+  },
+  "relations": {
+    "alternatives": [],
+    "related": [
+      "gtokentool"
+    ]
+  }
+}
