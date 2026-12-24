@@ -1,0 +1,40 @@
+{
+  "slug": "thetokenlauncher",
+  "name": "TheTokenLauncher",
+  "logoUrl": "https://www.thetokenlauncher.com/images/icon-512.png",
+  "category": "Web3 Wallet Tools",
+  "subcategory": [
+    "Token Management Tools"
+  ],
+  "chains": [
+    "BNB Chain",
+    "Base"
+  ],
+  "tags": [
+    "bep-20",
+    "token creator",
+    "multisender",
+    "liquidity locker",
+    "vesting"
+  ],
+  "pricing": "Paid",
+  "content": {
+    "short": "TheTokenLauncher creates tokens on BNB Chain and Base, with multisender, liquidity lock and vesting tools for after launch.",
+    "description": "TheTokenLauncher is for people who want a BEP-20 token on BNB Chain or an ERC-20 token on Base without hiring a developer. After launch, the same site can open a PancakeSwap or Uniswap pool, send tokens to a list of wallets, lock LP tokens until a set date, and release team tokens over time. The multisender, locker and vesting contracts have no owner or admin, and their source is verified on BscScan and BaseScan.",
+    "meta": "TheTokenLauncher creates tokens on BNB Chain and Base, with multisender, liquidity lock and vesting tools for after launch. Discover TheTokenLauncher and other Web3 Wallet Tools on Lancers Web3...",
+    "pageTitle": "TheTokenLauncher - Web3 Wallet Tools - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://www.thetokenlauncher.com/",
+    "github": "https://github.com/grahammccann2009/thetokenlauncher-bep20-token",
+    "docs": "https://www.thetokenlauncher.com/pricing/",
+    "twitter": "https://x.com/TheTokenLaunchr"
+  },
+  "relations": {
+    "alternatives": [],
+    "related": [
+      "team-finance",
+      "gtokentool"
+    ]
+  }
+}
