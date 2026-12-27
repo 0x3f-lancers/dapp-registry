@@ -1,0 +1,36 @@
+{
+  "slug": "vestrionis",
+  "name": "Vestrionis",
+  "logoUrl": "https://vestrionis.io/vestria-icon-512.png",
+  "category": "DeFi Dapps",
+  "subcategory": [
+    "DeFi Yield Farming Platforms"
+  ],
+  "chains": [
+    "BNB Chain"
+  ],
+  "tags": [
+    "Fixed-Term Vaults",
+    "Liquidity Vaults",
+    "Soulbound Receipts",
+    "BEP-20",
+    "DeFi"
+  ],
+  "pricing": "Free",
+  "content": {
+    "short": "Vestrionis offers fixed-term BNB and USDC liquidity vaults on BNB Smart Chain with soulbound ERC-721 receipts.",
+    "description": "Vestrionis is a DeFi platform for fixed-term on-chain liquidity vaults with soulbound ERC-721 receipts. The Vestria Liquidity Vault accepts fixed-term BNB and USDC deposits for 3, 6, 12 or 24 months and issues a non-transferable receipt NFT (\"Vestria Liquidity Receipt\", symbol VLR, soulbound ERC-721). Token Vestria (VRIA) is a BEP-20 asset on BNB Smart Chain (contract 0x2AbE412185365e04BA3998C894Fc616Ee58E8b89); liquidity sits in a PancakeSwap V3 VRIA/USDC pool and the LP is locked via UNCX until December 2036. Contracts are source-verified and 12 public automated security reviews are published at https://vestrionis.io/audits.html.",
+    "meta": "Vestrionis - fixed-term BNB and USDC liquidity vaults on BNB Smart Chain with soulbound ERC-721 receipts.",
+    "pageTitle": "Vestrionis - DeFi Dapps - Lancers Web3 Explorer"
+  },
+  "links": {
+    "website": "https://vestrionis.io/",
+    "github": "https://github.com/vestrionis"
+  },
+  "relations": {
+    "alternatives": [],
+    "related": [
+      "pancakeswap"
+    ]
+  }
+}
